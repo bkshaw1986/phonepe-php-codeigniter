@@ -1,0 +1,16 @@
+:root { --primary:#cc3b09; --secondary:#03314b; }
+.bg-primary-tt { background: var(--primary)!important; }
+.text-primary-tt { color: var(--primary)!important; }
+.bg-secondary-tt { background: var(--secondary)!important; }
+.text-secondary-tt { color: var(--secondary)!important; }
+.stepper .step { display:inline-flex; align-items:center; gap:.5rem; }
+.stepper .dot { width:10px;height:10px;border-radius:50%;background:#dee2e6 }
+.stepper .active .dot { background: var(--primary); }
+.stepper .line { width:40px;height:2px;background:#dee2e6; margin:0 .5rem; }
+.stepper .active ~ .line { background:#dee2e6 }
+.card-shadow { box-shadow:0 10px 25px rgba(0,0,0,.06); border:0; }
+.btn-primary-tt { background:var(--primary); border-color:var(--primary); color:#fff; }
+.btn-primary-tt:hover { background:#b23306; border-color:#b23306;  color:#fff; }
+.btn-secondary-tt { background:var(--secondary); border-color:var(--secondary);  color:#fff; }
+.btn-secondary-tt:hover { background:#02253a; border-color:#02253a;  color:#fff; }
+.small-muted { font-size:.925rem; color:#6c757d }
